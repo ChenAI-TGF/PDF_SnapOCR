@@ -1,0 +1,5 @@
+{
+  "baidu_api_key": "在此填写你的百度API Key",
+  "baidu_secret_key": "在此填写你的百度Secret Key",
+  "default_ocr_engine": "easyocr"
+}

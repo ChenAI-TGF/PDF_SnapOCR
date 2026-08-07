@@ -14,6 +14,15 @@ ENV/
 # Project-generated files
 image/  # Local folder for downloaded images (not needed in repo)
 
+# 本地密钥与用户配置（勿提交，防止泄露 API Key）
+config/baidu_ocr.json
+config/*.local.json
+!.gitkeep
+
+# 用户自建模板可按需忽略；保留目录结构
+# templates/*.json 如需共享模板可注释下一行
+# templates/*.json
+
 # System-specific files
 .DS_Store  # macOS
 Thumbs.db  # Windows
